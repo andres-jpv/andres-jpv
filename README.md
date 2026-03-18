@@ -1,11 +1,10 @@
-<h1 align="center">👋 Hola, soy Jordan Pincay</h1>
-<h3 align="center">Desarrollador Odoo Junior · Python · Automatización IA · Guayaquil, Ecuador</h3>
+# Hola, soy Jordan Pincay 👋
 
-<p align="center">
-  <a href="https://linkedin.com/in/jpincayvinces"><img src="https://img.shields.io/badge/LinkedIn-jpincayvinces-0077B5?style=flat&logo=linkedin" alt="LinkedIn"/></a>
-  <a href="mailto:j.pincayvinces@gmail.com"><img src="https://img.shields.io/badge/Email-j.pincayvinces@gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Odoo-18.0%20%2F%2019.0-714B67?style=flat&logo=odoo&logoColor=white" alt="Odoo"/>
-</p>
+**Desarrollador Odoo Junior · Python · Automatización IA · Guayaquil, Ecuador**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jpincayvinces-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/jpincayvinces)
+[![Email](https://img.shields.io/badge/Email-j.pincayvinces@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:j.pincayvinces@gmail.com)
+![Odoo](https://img.shields.io/badge/Odoo-18.0%20%2F%2019.0-714B67?style=flat&logo=odoo&logoColor=white)
 
 ---
 
